@@ -2,8 +2,8 @@
 var e = "treasure-codex-cache-v1", t = [
 	"./",
 	"./apple-touch-icon.png",
-	"./assets/index-B0VriKsO.css",
-	"./assets/index-CA5i2V7m.js",
+	"./assets/index-CPq5Lipj.js",
+	"./assets/index-DWJ_DEmK.css",
 	"./assets/uicons-regular-rounded-J3WOUERV-0sU45oCT.woff2",
 	"./config.json",
 	"./favicon.ico",
